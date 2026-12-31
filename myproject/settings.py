@@ -40,6 +40,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'myapp',
     'branch1app',
+    'branch2app',
+
 ]
 
 MIDDLEWARE = [
