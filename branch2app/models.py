@@ -2691,13 +2691,6 @@ class branch_closing(models.Model):
 
     flag = models.CharField(max_length=200)
 
-class background_color(models.Model):
-    theme_name = models.CharField(max_length=200)
-    username = models.CharField(max_length=200)
-    flag = models.CharField(max_length=200)
-
-
-
 
 
 ######## ACCOUNTS START HERE ##############
@@ -2811,8 +2804,9 @@ class share_holders(models.Model):
     flag = models.IntegerField()
 
 
-
 class background_color(models.Model):
     theme_name = models.CharField(max_length=200)
     username = models.CharField(max_length=200)
     flag = models.CharField(max_length=200)
+
+
