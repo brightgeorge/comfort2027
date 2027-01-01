@@ -47,6 +47,8 @@ INSTALLED_APPS = [
     'branch6app',
     'branch7app',
 
+    'branch21app',
+
 ]
 
 MIDDLEWARE = [

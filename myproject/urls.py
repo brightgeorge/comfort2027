@@ -26,6 +26,8 @@ import branch5app.b5userurls
 import branch6app.b6userurls
 import branch7app.b7userurls
 
+import branch21app.b21userurls
+
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -37,4 +39,6 @@ urlpatterns = [
     path('br5/', include(branch5app.b5userurls)),
     path('br6/', include(branch6app.b6userurls)),
     path('br7/', include(branch7app.b7userurls)),
+
+    path('br21/', include(branch21app.b21userurls)),
 ]
