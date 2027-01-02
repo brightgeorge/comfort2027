@@ -49,6 +49,7 @@ INSTALLED_APPS = [
 
     'branch21app',
     'branch22app',
+    'branch23app',
 
 ]
 

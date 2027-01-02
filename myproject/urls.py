@@ -28,6 +28,7 @@ import branch7app.b7userurls
 
 import branch21app.b21userurls
 import branch22app.b22userurls
+import branch23app.b23userurls
 
 
 urlpatterns = [
@@ -43,4 +44,6 @@ urlpatterns = [
 
     path('br21/', include(branch21app.b21userurls)),
     path('br22/', include(branch22app.b22userurls)),
+    path('br23/', include(branch23app.b23userurls)),
+
 ]
